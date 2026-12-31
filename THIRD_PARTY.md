@@ -19,9 +19,9 @@ Semantic matching is off by default. PineCue uses BAAI’s original FP32 checkpo
 
 ## 许可范围 · Scope
 
-上面的许可适用于对应的第三方组件。[青松提词软件许可协议](LICENSE.md)仅覆盖应用的自有部分。可在[第三方许可目录](third-party-licenses/)查阅各组件的许可和声明。
+上面的许可适用于对应的第三方组件。青松提词自有代码采用 [GPL-3.0-only](LICENSE)。可在[第三方许可目录](third-party-licenses/)查阅各组件的许可和声明。
 
-The licenses above apply to their respective components. The [PineCue software license](LICENSE.md) covers the proprietary parts of the app. See [third-party notices](third-party-licenses/) for the individual license texts.
+The licenses above apply to their respective components. PineCue’s own code is licensed under [GPL-3.0-only](LICENSE). See [third-party notices](third-party-licenses/) for the individual license texts.
 
 ## Eigen · MPL 2.0
 
@@ -36,3 +36,9 @@ The following sources and patches correspond to the upstream build manifests. Co
 | [ONNX Runtime 1.28.2 · 构建步骤 / Build steps](https://github.com/microsoft/onnxruntime/blob/v1.28.2/cmake/external/eigen.cmake) | [1. s390x-build.patch](https://raw.githubusercontent.com/microsoft/onnxruntime/v1.28.2/cmake/patches/eigen/s390x-build.patch) → [2. s390x-build-werror.patch](https://raw.githubusercontent.com/microsoft/onnxruntime/v1.28.2/cmake/patches/eigen/s390x-build-werror.patch) |
 
 如有下载问题，请通过 [Issues](https://github.com/agepine/PineCue/issues) 联系维护者。For help obtaining the source, please open an issue.
+
+## 构建工具 · Build tools
+
+[Gradle Wrapper 9.3.1](https://github.com/gradle/gradle/tree/v9.3.1) · [License](third-party-licenses/gradle-LICENSE.txt) · [Notice](third-party-licenses/gradle-NOTICE.txt)
+
+构建脚本按固定版本下载模型和运行库，保留原始许可。仓库中未提交这些权重和 AAR。The build downloads pinned models and runtime libraries under their original licenses. Their weights and AARs are excluded from Git.

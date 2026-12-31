@@ -1,0 +1,18 @@
+<resources>
+    <style name="ProbeTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#6047E3</item>
+        <item name="android:windowBackground">#F6F6F9</item>
+    </style>
+    <style name="PineDark" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#C6BAFF</item>
+        <item name="android:windowBackground">#101016</item>
+    </style>
+</resources>

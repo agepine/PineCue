@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp" android:height="72dp"
+    android:viewportWidth="72" android:viewportHeight="72">
+    <!-- Speech waveform aligned with the current line. -->
+    <path android:strokeColor="#AC8CFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M12.5,33.9V38.1 M17.6,30.3V41.7 M22.7,33.9V38.1"/>
+    <path android:strokeColor="#48475B" android:strokeWidth="4.3" android:strokeLineCap="round"
+        android:pathData="M30.6,23.4H54.4"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.3" android:strokeLineCap="round"
+        android:pathData="M30.6,36H58.7"/>
+    <path android:strokeColor="#8B899F" android:strokeWidth="4.3" android:strokeLineCap="round"
+        android:pathData="M30.6,48.6H51.5"/>
+</vector>

@@ -1,0 +1,3 @@
+<!-- Fit the 72-unit mark to the center of the 108-unit adaptive icon canvas. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/pine_mark" android:inset="16.667%" />
