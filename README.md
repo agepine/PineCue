@@ -8,7 +8,7 @@
 
 ## 开始使用
 
-1. 打开 [GitHub Releases](https://github.com/AC379-gege/PineCue/releases)，在 **Assets** 下下载文件名以 `-arm64.apk` 结尾的安装包。支持 Android 10 及以上的 ARM64 手机。标有 **Pre-release** 的版本供公开测试。
+1. 打开 [GitHub Releases](https://github.com/agepine/PineCue/releases)，在 **Assets** 下下载文件名以 `-arm64.apk` 结尾的安装包。支持 Android 10 及以上的 ARM64 手机。标有 **Pre-release** 的版本供公开测试。
 2. 初次使用可打开示例稿，选择「全屏跟读」，在开始跟读时授权麦克风。一边读，一边观察当前行高亮。
 3. 要用手机原生相机录制，先选择悬浮模式，回到桌面后再打开相机。建议先录十秒，确认提词能跟上，也回听成片是否有人声。
 
