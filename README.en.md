@@ -2,7 +2,9 @@
 
 An offline Android teleprompter for talking to camera. Read at your own pace. Tap a line to reposition the prompt after an aside or a retake.
 
-[中文](README.md) · [Privacy and permissions](PRIVACY.md) · [Third-party components](THIRD_PARTY.md)
+[中文](README.md) · [Software license](LICENSE.md) · [Privacy and permissions](PRIVACY.md) · [Third-party components](THIRD_PARTY.md)
+
+**PineCue is free to use and its app source is private.** Individuals and organizations can use it for live streams, ads and paid videos. Please share the official download link. Reselling, redistributing or rebranding the app for publication requires separate authorization unless permitted by law. Third-party components retain their own licenses.
 
 ## First recording
 

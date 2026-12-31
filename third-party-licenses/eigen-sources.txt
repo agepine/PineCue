@@ -1,0 +1,16 @@
+Eigen · Mozilla Public License 2.0
+以下源码和补丁来自上游版本的构建清单。可复制网址在浏览器中下载。MPL 2.0 全文见「第三方许可」中的语音库依赖和 ONNX 声明。
+The links below follow the upstream build manifests. Copy a URL to your browser to download the source. The speech and ONNX notices include the full MPL 2.0 license.
+
+sherpa-onnx 2.0.4 · Eigen 5.0.1
+https://gitlab.com/libeigen/eigen/-/archive/5.0.1/eigen-5.0.1.tar.gz
+
+ONNX Runtime 1.22.0 / 1.28.2 · Eigen
+https://github.com/eigen-mirror/eigen/archive/1d8b82b0740839c0de7f1242a3585e3390ff5f33/eigen-1d8b82b0740839c0de7f1242a3585e3390ff5f33.zip
+
+ONNX Runtime 1.28.2 · 上游补丁，按顺序应用 / Upstream patches in order
+https://raw.githubusercontent.com/microsoft/onnxruntime/v1.28.2/cmake/patches/eigen/s390x-build.patch
+https://raw.githubusercontent.com/microsoft/onnxruntime/v1.28.2/cmake/patches/eigen/s390x-build-werror.patch
+
+如无法获取，请联系维护者 / For help obtaining the source
+https://github.com/agepine/PineCue/issues
