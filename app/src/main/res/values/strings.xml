@@ -271,6 +271,15 @@
     <string name="speech_details">Streaming Zipformer · Apache 2.0。使用 csukuangfj 发布的中英双语 ONNX 模型与词表，原始模型为 pfluo/k2fsa-zipformer-chinese-english-mixed。</string>
     <string name="semantic_source">语义增强</string>
     <string name="semantic_details">BAAI/bge-small-zh-v1.5 · MIT。使用北京智源人工智能研究院发布的原始权重和词表，在本地导出为全精度 FP32 ONNX，只取首个词元的向量。未量化。默认关闭，按需加载。</string>
+    <string name="app_license">开源许可</string>
+    <string name="gpl_full">查看 GPL 3.0 全文（英文）</string>
+    <string name="gpl_use">使用与修改</string>
+    <string name="gpl_use_body">青松提词的自有代码采用 GNU 通用公共许可证第 3 版（仅此版本）。你可以出于任何目的使用本应用，包括商业拍摄，也可以研究和修改源代码。你对稿件和成片享有的权利不受影响。</string>
+    <string name="gpl_share">分享与分发</string>
+    <string name="gpl_share_body">你可以按 GPL 免费分发或销售副本。分发时请保留版权及许可声明，附上许可全文，标明修改及日期，并按 GPL 提供所分发版本的对应源码。第三方组件按各自许可使用。</string>
+    <string name="gpl_source">项目源码</string>
+    <string name="gpl_warranty">在适用法律允许的范围内，本软件不提供担保。以上仅为摘要，完整条款见许可全文。</string>
+    <string name="eigen_sources">Eigen 源码与补丁</string>
     <string name="licenses">第三方许可</string>
     <string name="model_licenses">模型许可</string>
     <string name="engine_licenses">运行库许可</string>

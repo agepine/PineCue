@@ -8,7 +8,16 @@ An offline Android teleprompter for talking to camera. Read at your own pace. Ta
 
 [Build from source](BUILDING.md) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/agepine/PineCue/issues)
 
-This snapshot contains the Android source for v0.9.0-rc1. The published APK and original tag remain unchanged. Automatic archives for the original tag contain release documentation only.
+**Choose a version** · [Signed v0.9.0-rc1 build](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [Matching RC1 source](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [RC1 source ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+
+The original v0.9.0-rc1 tag contains release documentation only. Use the source links above for that build. The main branch adds the updated project link, offline GPL text and Eigen source information. The previously released APK retains its [original terms](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md). The published PineCue source is licensed under GPL-3.0-only.
+
+## Explore the code
+
+- [Offline speech recognition](app/src/main/java/cn/songge/prompt/probe/Speech.kt)
+- [Script tracking](app/src/main/java/cn/songge/prompt/probe/Follow.kt) and [tests](app/src/test/java/cn/songge/prompt/probe/FollowTest.kt)
+- [Semantic matching](app/src/main/java/cn/songge/prompt/probe/Fusion.kt) and [inference](app/src/main/java/cn/songge/prompt/probe/SemanticWorker.kt)
+- [Microphone service](app/src/main/java/cn/songge/prompt/probe/MicService.kt) and [overlay](app/src/main/java/cn/songge/prompt/probe/PromptWindow.kt)
 
 ## First recording
 
@@ -27,3 +36,7 @@ Export a local `.sgdraft` backup before changing devices or removing an earlier 
 ## Reporting an issue
 
 Include the device, Android and PineCue versions, mode, microphone and steps to reproduce. Use the sample script. Keep private scripts, detailed traces, backups, recordings and personal information out of public issues.
+
+## Copyright and license
+
+Copyright © 2026–2027 PineCue contributors. You may redistribute and modify this program under the GNU General Public License, version 3 only. To the extent permitted by law, the program comes without warranty, including implied warranties of merchantability or fitness for a particular purpose. See [LICENSE](LICENSE) for the full terms.

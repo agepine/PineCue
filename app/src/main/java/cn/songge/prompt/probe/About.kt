@@ -9,7 +9,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.*
 
-private const val PROJECT = "https://github.com/AC379-gege/PineCue"
+private const val PROJECT = "https://github.com/agepine/PineCue"
 
 private fun Context.openProject() {
     try {
@@ -95,6 +95,20 @@ internal fun Context.showAbout() = aboutPage(R.string.about) {
             paragraph(PROJECT)
         }
     }
+    entry(R.string.app_license) {
+        aboutPage(R.string.app_license) {
+            paragraph("GNU GPL v3 · GPL-3.0-only")
+            entry(R.string.gpl_full) { showNotice(R.string.gpl_full, "gpl-3.0") }
+            heading(R.string.gpl_use)
+            paragraph(getString(R.string.gpl_use_body))
+            heading(R.string.gpl_share)
+            paragraph(getString(R.string.gpl_share_body))
+            paragraph(getString(R.string.gpl_warranty))
+            heading(R.string.gpl_source)
+            paragraph(PROJECT)
+            entry(R.string.github_page) { openProject() }
+        }
+    }
     entry(R.string.model_sources) {
         aboutPage(R.string.model_sources) {
             heading(R.string.speech_source)
@@ -114,6 +128,13 @@ internal fun Context.showAbout() = aboutPage(R.string.about) {
                 R.string.ort_android to "ort-android",
                 R.string.ort_static to "ort-static"
             )) entry(title) { showNotice(title, file) }
+            entry(R.string.eigen_sources) {
+                aboutPage(R.string.eigen_sources) {
+                    assets.open("licenses/eigen-sources.txt").bufferedReader().useLines { lines ->
+                        lines.filter { it.isNotBlank() }.forEach { paragraph(it) }
+                    }
+                }
+            }
         }
     }
     entry(R.string.github_page) { openProject() }

@@ -10,7 +10,18 @@
 
 [从源码构建](BUILDING.md) · [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/agepine/PineCue/issues)
 
-本次公开的是 v0.9.0-rc1 对应的 Android 源码。已发布的 APK 和原始版本标签保持原样。旧标签的自动归档仅含发布资料。
+**版本选择**　[下载已签名的 v0.9.0-rc1](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [查看 RC1 对应源码](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [下载 RC1 源码 ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+
+原来的 v0.9.0-rc1 标签仅归档了发布文档。请用上面的链接获取对应源码。main 分支另含新版项目链接、离线 GPL 全文和 Eigen 来源说明。旧版 APK 仍按[发布时的使用条款](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md)提供，公开的自有源码按 GPL-3.0-only 授权。
+
+## 源码导航
+
+| 想了解什么 | 从这里开始 |
+| --- | --- |
+| 离线中英文识别 | [Speech.kt](app/src/main/java/cn/songge/prompt/probe/Speech.kt) |
+| 跟读定位、跳读和重复句 | [Follow.kt](app/src/main/java/cn/songge/prompt/probe/Follow.kt) · [FollowTest.kt](app/src/test/java/cn/songge/prompt/probe/FollowTest.kt) |
+| 语义增强与位置确认 | [Fusion.kt](app/src/main/java/cn/songge/prompt/probe/Fusion.kt) · [SemanticWorker.kt](app/src/main/java/cn/songge/prompt/probe/SemanticWorker.kt) |
+| 麦克风与悬浮窗 | [MicService.kt](app/src/main/java/cn/songge/prompt/probe/MicService.kt) · [PromptWindow.kt](app/src/main/java/cn/songge/prompt/probe/PromptWindow.kt) |
 
 ## 开始使用
 
@@ -37,3 +48,7 @@
 ## 反馈问题
 
 请在 Issues 提供手机型号、系统版本、提词器版本、所用模式、收音设备和复现步骤。请使用示例稿复现，勿公开真实稿件、备份、录音、含正文的诊断记录或个人信息。
+
+## 版权与许可
+
+Copyright © 2026–2027 PineCue contributors. 本程序按 GNU 通用公共许可证第 3 版（仅此版本）发布，允许依照许可再分发和修改。在适用法律允许的范围内，本程序不提供任何担保，包括对适销性或特定用途适用性的默示担保。完整条款见 [LICENSE](LICENSE)。

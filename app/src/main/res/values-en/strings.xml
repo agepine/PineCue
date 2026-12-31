@@ -273,6 +273,15 @@
     <string name="speech_details">Streaming Zipformer · Apache 2.0. Bilingual ONNX model and token file published by csukuangfj, based on pfluo/k2fsa-zipformer-chinese-english-mixed.</string>
     <string name="semantic_source">Semantic matching</string>
     <string name="semantic_details">BAAI/bge-small-zh-v1.5 · MIT. Original weights and vocabulary from Beijing Academy of Artificial Intelligence. Exported locally to FP32 ONNX with CLS output, without quantization. Disabled by default and loaded on demand.</string>
+    <string name="app_license">Open source license</string>
+    <string name="gpl_full">Read the full GNU GPL v3</string>
+    <string name="gpl_use">Use and modification</string>
+    <string name="gpl_use_body">PineCue code is licensed under the GNU General Public License, version 3 only. You may use it for any purpose, including commercial productions, and study and modify the source. Your rights in scripts and recordings are unaffected.</string>
+    <string name="gpl_share">Sharing and distribution</string>
+    <string name="gpl_share_body">You may share or sell copies under the GPL. Preserve notices, include the license, identify changes and their dates, and provide corresponding source as required by the GPL. Third-party components retain their own licenses.</string>
+    <string name="gpl_source">Source code</string>
+    <string name="gpl_warranty">This software comes without warranty to the extent permitted by law. This summary is for convenience. See the full license for the terms.</string>
+    <string name="eigen_sources">Eigen source and patches</string>
     <string name="licenses">Third-party licenses</string>
     <string name="model_licenses">Model licenses</string>
     <string name="engine_licenses">Runtime licenses</string>
