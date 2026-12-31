@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-label="PineCue">
+  <rect width="72" height="72" rx="17" fill="#191921"/>
+  <g fill="none" stroke-linecap="round" stroke-width="4.3">
+    <path stroke="#AC8CFF" stroke-width="3" d="M12.5,33.9V38.1 M17.6,30.3V41.7 M22.7,33.9V38.1"/>
+    <path stroke="#48475B" d="M30.6,23.4H54.4"/>
+    <path stroke="#FFFFFF" d="M30.6,36H58.7"/>
+    <path stroke="#8B899F" d="M30.6,48.6H51.5"/>
+  </g>
+</svg>
