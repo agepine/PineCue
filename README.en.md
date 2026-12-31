@@ -6,7 +6,7 @@ An offline Android teleprompter for talking to camera. Read at your own pace. Ta
 
 ## First recording
 
-1. Look for a signed APK under **Releases**. If there are no APKs yet, the first build is still in preparation. PineCue runs on ARM64 devices with Android 10 or later.
+1. Open [GitHub Releases](https://github.com/AC379-gege/PineCue/releases) and download the file ending in `-arm64.apk` under **Assets**. You need an ARM64 phone running Android 10 or later. Builds marked **Pre-release** are for public testing.
 2. Open the sample script or paste your own. Start in full screen and grant microphone access when prompted. Speech recognition runs on the device and supports Chinese and English.
 3. To film with another camera app, choose an overlay, then open the camera from the home screen. Make a ten-second test recording and play it back. Android may silence one app when two apps request microphone input. A moving prompt alone cannot confirm that your video has sound.
 
