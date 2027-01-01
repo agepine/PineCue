@@ -1,8 +1,8 @@
 # 第三方组件 · Third-party components
 
-青松提词 v0.9.0-rc1 的模型和运行库随 APK 分发，均在设备上运行。安装后可在「设置 → 关于青松提词 → 第三方许可」离线查看许可全文。
+青松提词 v0.9.0-rc2 的模型和运行库随 APK 分发，均在设备上运行。安装后可在「设置 → 关于青松提词 → 第三方许可」离线查看许可全文。
 
-PineCue v0.9.0-rc1 includes the following models and libraries. They run on the device. Open Settings → About PineCue → Third-party licenses for the full notices offline.
+PineCue v0.9.0-rc2 includes the following models and libraries. They run on the device. Open Settings → About PineCue → Third-party licenses for the full notices offline.
 
 | 用途 · Purpose | 组件和来源 · Component and source | 许可 · License |
 | --- | --- | --- |

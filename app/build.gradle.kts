@@ -15,8 +15,8 @@ android {
         targetSdk = 37
         ndk { abiFilters += "arm64-v8a" }
         testInstrumentationRunner = "cn.songge.prompt.probe.ModelSmoke"
-        versionCode = 19
-        versionName = "0.9.0-rc1"
+        versionCode = 20
+        versionName = "0.9.0-rc2"
     }
     // Both interface languages are available on first launch, even offline.
     bundle.language.enableSplit = false

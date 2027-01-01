@@ -21,6 +21,8 @@ class ModelSmoke : Instrumentation() {
     override fun onStart() {
         val result = Bundle()
         try {
+            checkReader()
+            result.putString("reader", "full screen and overlay OK")
             val res = targetContext.resources
             val line = "我们现在测试离线提词器的语音跟读功能"
             val script = "$line。明天的天气很适合在户外拍照。"

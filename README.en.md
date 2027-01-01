@@ -8,9 +8,13 @@ An offline Android teleprompter for talking to camera. Read at your own pace. Ta
 
 [Build from source](BUILDING.md) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/agepine/PineCue/issues)
 
-**Choose a version** · [Signed v0.9.0-rc1 build](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [Matching RC1 source](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [RC1 source ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+**Public beta** · [Signed v0.9.0-rc2 build](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc2) · [Matching source](https://github.com/agepine/PineCue/tree/v0.9.0-rc2) · [Source ZIP](https://github.com/agepine/PineCue/archive/refs/tags/v0.9.0-rc2.zip)
 
-The original v0.9.0-rc1 tag contains release documentation only. Use the source links above for that build. The main branch adds the updated project link, offline GPL text and Eigen source information. The previously released APK retains its [original terms](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md). The published PineCue source is licensed under GPL-3.0-only.
+The highlight starts on the first line. As you read, PineCue keeps one or two lines above it when space allows. Tap a previous line to read it again. Small windows prioritize the current and next lines.
+
+**Previous release** · [Signed v0.9.0-rc1 build](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [Matching RC1 source](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [RC1 source ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+
+The original v0.9.0-rc1 tag contains release documentation only. Use the source links above for that build. The previously released APK retains its [original terms](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md). The published PineCue source is licensed under GPL-3.0-only.
 
 ## Explore the code
 

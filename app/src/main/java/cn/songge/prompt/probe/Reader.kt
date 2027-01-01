@@ -94,8 +94,6 @@ internal class Reader @JvmOverloads constructor(context: Context, private val fl
         post { if (isAttachedToWindow) refresh(true) }
     }
 
-    private fun anchor() = if (height >= lineHeight * 4) lineHeight else 0
-
     fun refresh(force: Boolean = false) {
         val lines = layout ?: return
         val next = Probe.focus.offset.coerceIn(0, length())
@@ -110,14 +108,17 @@ internal class Reader @JvmOverloads constructor(context: Context, private val fl
         spans.removeSpan(current)
         if (at > 0) spans.setSpan(read, 0, at, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         if (at < length()) spans.setSpan(current, at, lines.getLineEnd(line), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-        val base = (lines.getLineTop(line) - anchor()).coerceAtLeast(0)
+        val first = ReadingViewport.firstLine(line, lines.lineCount, height, lines::getLineTop)
+        val base = lines.getLineTop(first)
         val speed = Probe.focus.speed
         val remaining = lines.getLineVisibleEnd(line) - at
-        val lead = if (!force && line > 0 && line < lines.lineCount - 1 && anchor() > 0 &&
+        // Never slide the only line of context out of view. Keep the opening rows still.
+        val preview = line - first == 2 && line < lines.lineCount - 1
+        val lead = if (!force && preview &&
             !Probe.paused && !Probe.focus.held && !Probe.focus.jump)
-            (lineHeight * Pace.lead(speed, remaining)).roundToInt() else 0
+            ((lines.getLineTop(first + 1) - base) * Pace.lead(speed, remaining)).roundToInt() else 0
         // Keep the preview short and monotonic until another word is confirmed.
-        val y = if (!force && !Probe.focus.jump && targetY in base..(base + lineHeight/2))
+        val y = if (preview && !force && !Probe.focus.jump && targetY in base..(base + lineHeight/2))
             maxOf(targetY, base + lead) else base + lead
         if (targetY == y && !force) return
         targetY = y
@@ -148,7 +149,8 @@ internal class Reader @JvmOverloads constructor(context: Context, private val fl
         }
         val bottom = scrollY + height
         val last = lines.getLineForVertical(bottom - 1)
-        val limit = if (lines.getLineBottom(last) > bottom) lines.getLineTop(last) else bottom
+        val limit = if (lines.getLineBottom(last) > bottom && lines.getLineTop(last) > scrollY)
+            lines.getLineTop(last) else bottom
         val save = canvas.save()
         canvas.clipRect(0, scrollY, width, limit)
         super.onDraw(canvas)
@@ -165,13 +167,18 @@ internal class Reader @JvmOverloads constructor(context: Context, private val fl
                 dragging = true
             }
             MotionEvent.ACTION_MOVE -> {
-                val maximum = (lines.getLineTop(lineCount - 1) - anchor()).coerceAtLeast(0)
+                val first = ReadingViewport.firstLine(lines.lineCount - 1, lines.lineCount, height, lines::getLineTop)
+                val maximum = lines.getLineTop(first)
                 scrollTo(0, (origin + down - event.y).roundToInt().coerceIn(0, maximum))
             }
             MotionEvent.ACTION_UP -> {
                 val tap = abs(down - event.y) < slop
-                val y = if (tap) event.y.toInt() else anchor() + lineHeight / 2
-                val line = lines.getLineForVertical(scrollY + y)
+                val line = if (tap) lines.getLineForVertical(scrollY + event.y.toInt()) else {
+                    val top = lines.getLineForVertical(scrollY)
+                    val middle = (lines.getLineTop(top) + lines.getLineBottom(top)) / 2
+                    val first = if (scrollY >= middle && top + 1 < lines.lineCount) top + 1 else top
+                    ReadingViewport.dragFocus(first, lines.lineCount, height, lines::getLineTop)
+                }
                 dragging = false
                 if (tap) performClick()
                 Probe.seek?.invoke(lines.getLineStart(line), if (tap) SeekKind.TAP else SeekKind.DRAG)

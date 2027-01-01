@@ -10,9 +10,13 @@
 
 [从源码构建](BUILDING.md) · [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/agepine/PineCue/issues)
 
-**版本选择**　[下载已签名的 v0.9.0-rc1](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [查看 RC1 对应源码](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [下载 RC1 源码 ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+**公开测试版**　[下载已签名的 v0.9.0-rc2](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc2) · [对应源码](https://github.com/agepine/PineCue/tree/v0.9.0-rc2) · [源码 ZIP](https://github.com/agepine/PineCue/archive/refs/tags/v0.9.0-rc2.zip)
 
-原来的 v0.9.0-rc1 标签仅归档了发布文档。请用上面的链接获取对应源码。main 分支另含新版项目链接、离线 GPL 全文和 Eigen 来源说明。旧版 APK 仍按[发布时的使用条款](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md)提供，公开的自有源码按 GPL-3.0-only 授权。
+跟读从第一行开始。读到后面时，高亮行上方会尽量留出一到两行。想重读，点一下上方的原文即可。小窗优先显示当前行和下一行。
+
+**历史版本**　[下载已签名的 v0.9.0-rc1](https://github.com/agepine/PineCue/releases/tag/v0.9.0-rc1) · [查看 RC1 对应源码](https://github.com/agepine/PineCue/tree/b27e48db74a3c6bfe7a659ee752e9ef11489d407) · [下载 RC1 源码 ZIP](https://github.com/agepine/PineCue/archive/b27e48db74a3c6bfe7a659ee752e9ef11489d407.zip)
+
+原来的 v0.9.0-rc1 标签仅归档了发布文档。请用上面的链接获取对应源码。旧版 APK 仍按[发布时的使用条款](https://github.com/agepine/PineCue/blob/5a2447bf41cc4b32419d7dc66f842fe37fc60c02/LICENSE.md)提供，公开的自有源码按 GPL-3.0-only 授权。
 
 ## 源码导航
 
